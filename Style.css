@@ -1,0 +1,16 @@
+img {
+    border: 1px;
+    border-radius: 4px;
+    padding:5px;
+    width:450px;
+}
+
+fieldset{
+    border:none;
+}
+
+table,th,td{
+    border:1px solid black;
+    border-collapse: collapse;
+  
+}

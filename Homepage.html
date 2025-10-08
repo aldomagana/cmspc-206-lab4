@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Alchemy Cafe</title>
+        <link rel="stylesheet" href="Style.css">
+    </head>
+    <body>
+        <h1>Welcome to Alchemy Cafe!!</h1>
+        <img src="cafe.jpeg">
+        <h3><a href="Table.html">check out more</a></h3>
+        <p>Please select which coffee flavor you would like to purchase from our collection</p>
+        <form action="Thankyou.html">
+            <fieldset>
+            <legend>Note* Please fill out the form in full</legend>
+            <label for="name">Name:</label>
+            <input type="text" id="name">
+            </fieldset>
+            
+            <fieldset>
+            <legend>Coffee Inventory:</legend>
+            <input type="checkbox" id="Colombia" name="brand" value="Colombia">
+            <label for="Colombia">Colombia Anaerobic for $6.39</label><br>
+           <input type="checkbox" id="Mexican" name="brand" value="Mexican">
+            <label for="Mexican">Mexican Honey Bourbon for $8.29</label><br>
+            <input type="checkbox" id="Decaf" name="brand" value="Decaf">
+            <label for="Decaf">Decaf Condor for $4.95</label><br>
+            <input type="checkbox" id="Roast" name="brand" value="Roast">
+            <label for="Roast">Limited Roast Sample Box for $26.00</label><br>
+           </fieldset>
+            
+            <fieldset>
+            <legend>Payment Type:</legend>
+            <input type="radio" id="Visa" name="card" value="Visa">
+            <label for="Visa">Visa</label><br>
+           <input type="radio" id="MasterCard" name="card" value="MasterCard">
+            <label for="MasterCard">Master Card</label><br>
+            <input type="radio" id="Discover" name="card" value="Discover">
+            <label for="Discover">Discover</label><br>
+           </fieldset>
+            <input type="reset" value="reset">
+            <input type="submit" value="Submit">
+        </form>
+    
+        
+    </body>
+</html>
